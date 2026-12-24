@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta>
+    <title> website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <script src=""></script>
+    <style>
+        * {
+            padding: 0%;
+            margin: 0%;
+        }
+
+        .navbar {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            background-color: white;
+            padding: 5px;
+        }
+
+        nav {
+            background-color: white;
+            color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            width: 5rem;
+            height: 1erm;
+        }
+
+        .link {
+            margin: 10px;
+            text-decoration: none;
+            color: black;
+        }
+
+        .link:hover {
+            color: yellowgreen;
+        }
+
+        .bi {
+            color: brown;
+        }
+
+        /* .search{display: flex;
+               justify-content: right;
+                } */
+        .banner1 {
+            width: 100%;
+            height: 30rem;
+        }
+
+        .heading {
+            text-align: center;
+        }
+
+        .dress1 {
+            width: 15rem;
+            height: 25rem;
+        }
+
+        .main-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .footer {
+            background-color: black;
+            display: flex;
+            justify-content: space-around;
+            padding: 3rem 0 3rem 0;
+        }
+
+        ul {
+            color: white;
+            list-style: none;
+        }
+
+        .now {
+            display: flex;
+            justify-content: end;
+        }
+
+        @media screen and (max-width:768px) {
+            .navbar {
+                visibility: hidden;
+                /* display: none; */
+            }
+
+            .search {
+                visibility: hidden;
+            }
+             #toggle {display: block !important;}
+
+        }
+
+        @media screen and { (max-width: 1400px;)
+            .mobile_nav{display: none;}
+            #toggle{display: none;}
+            
+        }
+        
+
+
+    
+
+
+    </style>
+
+</head>
+
+<body>
+
+
+    <div class="topbar">
+        <marquee behavior="" direction="">
+            <h3>
+                <italic>upto 50%off on all items</italic>
+            </h3>
+        </marquee>
+    </div>
+
+
+    <nav>
+        <img src="logo.jpg" class="logo" alt=" logo">
+        
+        <ul class="navbar">
+
+            <li> <a class="link" href="index.html"> <i class="bi bi-house"></i> HOME </a> </li>
+            <li> <a class="link" href="about.html"> <i class="bi bi-file-person"></i> ABOUT US </a> </li>
+            <li> <a class="link" href="contact.html"> <i class="bi bi-person-lines-fill"></i> CONTACT US </a> </li>
+            <li> <a class="link" href="products.html"> <i class="bi bi-images"></i> PRODUCTS </a> </li>
+        </ul>
+
+        <form class="search">
+            <input type="text" placeholder="SEARCH">
+        </form>
+
+        <i class="bi bi-list" id="toggle" onclick="open_navbar()"></i>
+
+
+        <i class="bi bi-x-square" onclick="close_navbar()"></i>
+    </nav>
+
+    <nav class="mobile_nav" id="mobile_nav" style="display: none;">
+        <ul class="mobile_navbar">
+            <li> <a class="link" href="index.html"> <i class="bi bi-house"></i> HOME </a> </li>
+            <li> <a class="link" href="about.html"> <i class="bi bi-file-person"></i> ABOUT US </a> </li>
+            <li> <a class="link" href="contact.html"> <i class="bi bi-person-lines-fill"></i> CONTACT US </a> </li>
+            <li> <a class="link" href="products.html"> <i class="bi bi-images"></i> GALLERY </a> </li>
+
+        </ul>
+        <form class="mobile_search_input">
+            <input type="text" placeholder="SEARCH">
+        </form>
+
+
+    </nav>
+    <!-- <div> <img src="logo.jpg" alt=""></div> -->
+
+    <!-- <a href="index.html">home</a>
+<a href="about.html">about</a>
+<a href="wa.me/923223395262">contact us</a> -->
+    <section>
+     <div>
+        <h1> About us</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, repudiandae vitae deleniti explicabo, eaque porro perferendis numquam laborum obcaecati natus voluptas repellendus, debitis voluptatibus repellat tenetur adipisci eius nobis quas.lorem 500
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores labore nesciunt, quidem eaque recusandae veniam tempora expedita enim totam corrupti iure minus incidunt odit necessitatibus? Deleniti repellat porro incidunt <accusantium class="lorem">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Atque, possimus nobis dolorum perferendis corporis est iure repellendus pariatur, nulla harum odit ratione totam laboriosam quia nihil consectetur saepe! Architecto, a? Sapiente, ut! In modi saepe atque exercitationem repellendus nihil inventore laudantium nulla consequatur est delectus tenetur voluptatibus doloremque beatae expedita illum dolores optio nesciunt consequuntur aliquam pariatur, officia assumenda. Commodi, illum perspiciatis quaerat, sequi blanditiis quidem dolorum nisi in ea, similique sapiente at. Animi culpa dolorum, ad placeat molestiae eveniet? Reiciendis enim eum accusamus architecto, dolorem est possimus autem, tenetur officiis rerum distinctio quod ex pariatur nam adipisci veniam asperiores, iusto dignissimos maxime ut aliquam alias nobis? Necessitatibus sint magni quidem esse sed praesentium obcaecati nisi aut dicta earum dignissimos natus velit, nesciunt ullam, eligendi ea impedit quas ipsa ducimus similique aspernatur temporibus? Delectus enim voluptatum non eligendi vitae harum voluptatibus quaerat incidunt error? Corporis architecto sed, quos qui ut id velit alias deleniti, et numquam magni ducimus voluptas in nam atque? Laudantium earum veniam eum velit est magni ea quidem blanditiis asperiores ratione at odit saepe sit eveniet cum et ab in expedita quam, dolor ipsum consequatur doloremque labore officia? Error officia repellendus amet quidem, temporibus a doloribus beatae eius ea dolor aliquid nihil dolores eligendi non tempora perferendis modi eaque reprehenderit deserunt ut nemo. Incidunt possimus, accusantium sit, numquam nesciunt corrupti ullam nisi voluptatibus iure architecto voluptatem mollitia vel? Perspiciatis assumenda debitis rem, magni fugiat nostrum. Sint laboriosam rerum temporibus nobis animi ratione consequuntur magnam placeat, voluptatum magni. Quaerat omnis magnam ducimus? Numquam pariatur, inventore, quam libero enim, expedita delectus temporibus aliquam esse reiciendis iste! Provident laudantium exercitationem eaque necessitatibus magnam facilis corrupti placeat nobis animi officia quia, illum iusto! Id, aliquam, rerum nostrum dignissimos atque est nam vel maxime iusto dolorem possimus qui facere in nulla optio, ullam neque autem minus a quidem vero distinctio. Iste odio labore alias, officiis obcaecati asperiores nobis delectus! Officia ipsa facere temporibus recusandae aliquid numquam eveniet quas nobis iste fuga repellendus aliquam, libero, tempore laboriosam! Magni distinctio esse illo quidem, totam ipsam blanditiis possimus recusandae fuga necessitatibus, sunt ut natus tempora nostrum dignissimos sapiente. Corporis id temporibus, dolore, quibusdam rerum at saepe consequatur excepturi impedit cumque illum doloribus nihil totam aut amet nesciunt magnam fugiat aliquam, modi quidem hic. Voluptatum blanditiis perferendis illo rerum magni sed, neque qui tenetur? Vel placeat, libero nihil veniam, excepturi possimus vitae nulla veritatis velit praesentium et sequi magnam eaque quam obcaecati ex eius autem voluptas unde, numquam soluta molestias! Voluptatibus, nam voluptas velit ut quas atque reiciendis, harum ducimus officia architecto at laudantium repellat? Fugiat modi quos tempore, quasi alias delectus! Iste, repudiandae praesentium qui unde ut maxime, quidem facilis nihil quod aliquam eos quo doloribus vitae! Quas consequatur vel nemo, expedita molestias, iure provident quae cumque harum temporibus numquam eveniet. Doloremque minus nam rem, quod iure dignissimos facere voluptates, quos, hic nisi mollitia molestias! Ut natus, expedita adipisci aut eum ratione laborum in suscipit asperiores quae, et eligendi autem amet, odio perferendis nulla magni.
+      </accusantium>
+        </p>
+     </div>
+    </section>
+
+
+
+    <footer class=" footer">
+        <ul>
+            <li> Home</li>
+            <li>About us</li>
+            <li> Contact us</li>
+            <li>Gallery</li>
+        </ul>
+        <ul>
+            <li> Home</li>
+            <li>About us</li>
+            <li> Contact us</li>
+            <li>Gallery</li>
+        </ul>
+        <ul>
+            <li> Home</li>
+            <li>About us</li>
+            <li> Contact us</li>
+            <li>Gallery</li>
+        </ul>
+
+
+
+    </footer>
+    <script>
+        function open_navbar() {
+
+            let value = document.getElementById("toggle").classList.value
+            if ( value == 'bi bi-list'){
+                document.getElementById("toggle").classList.value = "bi bi-x-square"
+                document.getElementById("mobile_nav").style.display = "block"
+            }else{
+                document.getElementById("toggle").classList.value = "bi bi-list"
+                document.getElementById("mobile_nav").style.display = "none"
+            }
+
+            
+
+        }
+        
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+</html>

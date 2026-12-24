@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.jquery.com/jquery-4.1.0.js" integrity="sha256-P4IlcYIfOn3YB0zga4ZJhrt/OdwjOrKSQsdxQykVcM4=" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+<body>
+    <p id="hide_and_show"> hide this</p>
+    <button id="hide"> hide </button>
+    <!--  -->
+
+    <script>
+        // document.getElementById("show")
+        // $("#show").click( function(){
+        //     $("#hide_and_show").show()<button id="show"> show </button>
+        // })
+
+        // $ ( "#hide").click( function(){
+        //     $("#hide_and_show").hide()
+
+        // })
+
+        // $ ( '#show').click(function(){
+        //     $('#hide_and_show').show()
+        // })
+
+        // $("#hide").click( function(){
+        //     if( $("#hide").text() == "hide"){
+        //         $('#hide_and_show').hide()
+        //         $('#hide').text('show')
+        //     }})
+
+        $('#hide').click(function(){
+            if( $('#hide').text() == 'hide'){
+                $( '#hide_and_show').hide()
+                $('#hide').text( 'show')
+            }else{$('#hide_and_show').show()
+                $('#hide').text('hide')
+            }
+        })
+        
+    </script>
+    
+</body>
+</html>

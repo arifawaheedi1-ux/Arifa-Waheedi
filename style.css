@@ -1,0 +1,6 @@
+*{margin: 0%;
+padding: 0%;
+box-sizing: border-box;}
+body{background-color:rgb(238, 221, 200);}
+.topbar{background-color: rgb(231, 194, 150);}
+.heading{ background-color:black; color:aliceblue;'Courier New', Courier, monospace;border-style:solid;}
